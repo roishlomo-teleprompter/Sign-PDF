@@ -525,3 +525,8 @@ body[data-screen=upload] .upload-row .upload:is(.file-ready,.uploaded) .upload-s
 .recipient-option input{width:20px;height:20px;flex:0 0 20px}.recipient-option span{min-width:0;overflow-wrap:anywhere}.recipient-option small{display:block;color:#64748b}
 @media(max-width:650px){.directory-header{flex-direction:column;align-items:stretch;padding:18px 0}.directory-header>.ev-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}.directory-header button{width:100%;font-size:14px;padding:12px 8px}.directory-header h1{font-size:24px}}
 .recipient-option[hidden]{display:none}
+
+.recipient-option input[type=checkbox]{appearance:none;-webkit-appearance:none;border:2px solid #94a3b8;border-radius:50%;background:#fff;cursor:pointer;margin:0}
+.recipient-option input[type=checkbox]:checked{border-color:#2455f5;background:#2455f5;box-shadow:inset 0 0 0 4px #fff}
+.recipient-option:has(input:checked){border-color:#779aff;background:#eef4ff}
+.ev-field[hidden]{display:none}
