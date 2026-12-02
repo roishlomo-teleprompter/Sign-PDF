@@ -511,3 +511,17 @@ body[data-screen=upload] .upload-row .upload:is(.file-ready,.uploaded) .upload-s
 .topbar .header-tools .language-picker .lang-switch{top:calc(100% + 6px);left:auto;right:0;inset-inline-start:auto;inset-inline-end:0;width:min(230px,100%);min-width:0;max-width:100%;box-sizing:border-box;max-height:min(65dvh,480px);overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain}
 .topbar .lang-switch button{min-width:0;white-space:normal;overflow-wrap:anywhere}
 @media(max-width:360px){.topbar{gap:8px}.topbar .brand{gap:8px}.topbar .brand-copy b{font-size:20px!important}.topbar .brand-icon{width:42px!important;height:42px!important}.topbar .header-tools{gap:8px}}
+
+/* Directory actions must wrap within the mobile application width. */
+#eventsRoot{min-width:0;max-width:100%;box-sizing:border-box}
+.directory-header{flex-wrap:wrap;min-width:0;gap:14px}
+.directory-header h1{min-width:0;margin:0;overflow-wrap:anywhere}
+.directory-header>.ev-row{display:flex;flex-wrap:wrap;gap:10px;min-width:0;max-width:100%}
+.directory-header button{min-width:0;white-space:normal;overflow-wrap:anywhere;box-sizing:border-box}
+.directory-card,.directory-card>div{min-width:0}.directory-card small{overflow-wrap:anywhere}
+.recipient-choices{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.recipient-choices button{flex:1;min-width:0;white-space:normal}
+.recipient-list{display:grid;gap:8px;max-height:48dvh;overflow:auto;margin:14px 0}
+.recipient-option{display:flex;align-items:center;gap:12px;border:1px solid #dce4f3;border-radius:14px;padding:12px;cursor:pointer;min-width:0}
+.recipient-option input{width:20px;height:20px;flex:0 0 20px}.recipient-option span{min-width:0;overflow-wrap:anywhere}.recipient-option small{display:block;color:#64748b}
+@media(max-width:650px){.directory-header{flex-direction:column;align-items:stretch;padding:18px 0}.directory-header>.ev-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}.directory-header button{width:100%;font-size:14px;padding:12px 8px}.directory-header h1{font-size:24px}}
+.recipient-option[hidden]{display:none}
